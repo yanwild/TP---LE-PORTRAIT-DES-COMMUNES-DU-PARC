@@ -2,6 +2,9 @@
 
 ## Choix : quelles communes et selon quelle règle, comment chaque donnée est représentée, et pourquoi
 
+### Quelles communes et selon quelle règle
+
+### Comment chaque donnée est représentée et purquoi
 
 ## Contrôles : ce que vous avez vérifié, avec les chiffres obtenus
 
